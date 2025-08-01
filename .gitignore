@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# State files
+chrome_hearts_*.json
+
+# Build artifacts
+chromemonitor
+ChromeMonitor
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
